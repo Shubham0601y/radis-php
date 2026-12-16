@@ -23,6 +23,10 @@ composer require radis/radis-php
 
 Or install from a Git repository using Composer's VCS repository configuration.
 
+```bash
+composer update radis/radis-php
+```
+
 ## Plain PHP usage
 
 ```php
@@ -107,23 +111,23 @@ class UserController
 
 ## Available methods
 
-| Method | Result / behavior |
-|---|---|
-| `set($key, $value, $ttl = 0)` | Store a JSON value |
-| `get($key)` | Value, or `null` if missing |
-| `getWithMetadata($key)` | `['key', 'value', 'ttl']`, or `null` |
-| `del($key)` / `delete($key)` | `bool` |
-| `exists($key)` | `bool` |
-| `type($key)` | Type string |
-| `ttl($key)` | `null` missing, `0` persistent, otherwise remaining seconds |
-| `persist($key)` | Remove expiration |
-| `rename($key, $newKey)` | Rename a key |
-| `copy($key, $newKey)` | Copy a key |
-| `mset($values, $ttl = 0)` | Set multiple values with one TTL |
-| `mget($keys)` | Array of records returned by the API |
-| `mdel($keys)` | Number of deleted keys |
-| `expireMultiple($keys, $ttl)` | Set expiration on multiple keys |
-| `entries()` | Current tenant's entries |
+| Method                        | Result / behavior                                           |
+| ----------------------------- | ----------------------------------------------------------- |
+| `set($key, $value, $ttl = 0)` | Store a JSON value                                          |
+| `get($key)`                   | Value, or `null` if missing                                 |
+| `getWithMetadata($key)`       | `['key', 'value', 'ttl']`, or `null`                        |
+| `del($key)` / `delete($key)`  | `bool`                                                      |
+| `exists($key)`                | `bool`                                                      |
+| `type($key)`                  | Type string                                                 |
+| `ttl($key)`                   | `null` missing, `0` persistent, otherwise remaining seconds |
+| `persist($key)`               | Remove expiration                                           |
+| `rename($key, $newKey)`       | Rename a key                                                |
+| `copy($key, $newKey)`         | Copy a key                                                  |
+| `mset($values, $ttl = 0)`     | Set multiple values with one TTL                            |
+| `mget($keys)`                 | Array of records returned by the API                        |
+| `mdel($keys)`                 | Number of deleted keys                                      |
+| `expireMultiple($keys, $ttl)` | Set expiration on multiple keys                             |
+| `entries()`                   | Current tenant's entries                                    |
 
 ### Multiple values
 
