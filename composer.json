@@ -23,5 +23,14 @@
     }
   },
   "minimum-stability": "stable",
-  "prefer-stable": true
+  "prefer-stable": true,
+  "repositories": [
+    {
+      "type": "vcs",
+      "url": "https://github.com/Shubham0601y/radis-php"
+    }
+  ],
+  "require": {
+    "radis/radis-php": "dev-main"
+  }
 }
